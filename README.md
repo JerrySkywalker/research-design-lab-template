@@ -2,6 +2,8 @@
 
 An intentionally small, agent-native starting point for executable research. It separates candidate research, evidence, and explicit Owner-adopted project state so a new project can begin work without inheriting a domain or an architecture.
 
+The [stable v1.1.0 release](https://github.com/JerrySkywalker/research-design-lab-template/releases/tag/v1.1.0) includes optional Lean/Mathlib support. The [Research Vault Template](https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.1.0) holds reviewed knowledge shared across projects. A separate [Research Publication Template](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) collection can use reviewed evidence references when a manuscript is in scope.
+
 ## Start a new project
 
 1. Create a new repository from this template and replace this README's title and opening paragraph with the project's private identity. Do not retain `Research Design Lab Template` as a second title or copy the generic introduction below a project-specific introduction.
@@ -10,7 +12,7 @@ An intentionally small, agent-native starting point for executable research. It 
 4. Add candidates to `hypotheses/REGISTER.md`; admit research or experiments through their templates before treating an output as evidence.
 5. Keep compact, reviewable evidence in the repository and keep generated or heavyweight material at the storage boundary described below.
 
-Framework sections that may remain after specialization are **State model**, **Directory roles**, **Storage boundaries**, and **Working with agents**. Replace any template branding, placeholder project name, template quick-start text, and example-only identity content. Delete instructions that no longer fit rather than leaving two competing repository identities.
+Framework sections that may remain after specialization are **State model**, **Directory roles**, **Storage boundaries**, and **Working with agents**. Replace template branding, the release introduction, placeholder project names, template quick-start text, and example-only identity content. Delete instructions that no longer fit rather than leaving two competing repository identities.
 
 Use [safe instance upgrades](docs/UPGRADE.md) when reviewing a later template release. It defines the shared ownership roles, exact version semantics, four final delta dispositions, and the rule that populated project research is never overwritten by a template upgrade.
 
