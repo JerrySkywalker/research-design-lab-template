@@ -29,3 +29,13 @@ Use the existing evidence, interpretation and decision lifecycle. A formal check
 Semantic promotion proposes a reviewed explanatory note in the Vault with source context and an exact repository, commit, path and declaration. Formal promotion separately proposes original, reusable code in an independent Lake library or upstream. Preserve the originating proof and evidence, check license and confidentiality, review public surface and assumptions, and verify clean downstream Lake imports pinned to an exact revision. The source and the note evolve independently.
 
 For populated instances, use the [three-way upgrade process](UPGRADE.md). Port reusable instructions or skip the optional scaffold with a documented rationale. Adapt specialized README or ignore rules only when wanted. Keep existing code, claims, manifests, evidence, ownership and Git modes. Accepting a template revision does not opt a project in to Lean.
+
+## Optional domain libraries
+
+A proof may use an independently pinned domain library such as Physlib for quantity
+and dimensional reasoning. Pin Lean, Mathlib, the added library and the resolved
+transitive source revisions together. Compile the project's native imports, record
+the exact expected propositions and dependent definition values, and audit allowed
+axioms. An import alone establishes availability. The proof receipt covers the
+represented statement and its assumptions. An executable model or a physical
+measurement has a separate verification and admission path.

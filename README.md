@@ -2,7 +2,7 @@
 
 An intentionally small, agent-native starting point for executable research. It separates candidate research, evidence, and explicit Owner-adopted project state so a new project can begin work without inheriting a domain or an architecture.
 
-The [stable v1.1.0 release](https://github.com/JerrySkywalker/research-design-lab-template/releases/tag/v1.1.0) includes optional Lean/Mathlib support. The [Research Vault Template](https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.1.0) holds reviewed knowledge shared across projects. A separate [Research Publication Template](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) collection can use reviewed evidence references when a manuscript is in scope.
+The [stable v1.2.0 release](https://github.com/JerrySkywalker/research-design-lab-template/releases/tag/v1.2.0) includes optional Lean/Mathlib support. The [Research Vault Template](https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.2.0) holds reviewed knowledge shared across projects. A separate [Research Publication Template](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) collection can use reviewed evidence references when a manuscript is in scope. The link identifies a compatible RPT baseline. Later RPT releases follow an independent version cycle.
 
 ## Start a new project
 
@@ -60,6 +60,10 @@ Read [research/CONVERSATION_INGESTION.md](research/CONVERSATION_INGESTION.md) be
 The [governance contract](docs/GOVERNANCE.md) defines `CAPTURE`, `ROUTINE_UPDATE`, and `CANONICAL_CHANGE`, the human and Owner review gates, evidence and decision boundaries, and ordinary Git handling for concurrent work.
 
 Claims use explicit labels: **SOURCE FACT**, **OWNER-PROVIDED**, **INFERENCE**, **ASSUMPTION**, **DESIGN CHOICE**, or **CALCULATION / RESULT**. Agents work within admitted scope, preserve Owner decisions, and do not add services, databases, RAG, middleware, or custom workflow tooling without a demonstrated requirement.
+
+## Optional research continuity
+
+[Research memory](docs/RESEARCH_MEMORY.md) and [scientific problem records](docs/SCIENTIFIC_PROBLEM.md) provide optional conventions for resumption, run provenance and research figures.
 
 ## Optional Formal Mathematics
 

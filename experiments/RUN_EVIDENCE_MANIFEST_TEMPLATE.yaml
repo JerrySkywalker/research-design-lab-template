@@ -19,3 +19,15 @@ outputs:
 failure_or_block: <none or concise preserved record>
 interpretation_boundary: <what this evidence does and does not establish>
 reproduction: <concise steps or why not reproducible>
+# Optional supplemental run metadata may live in a linked record.
+# Identify each original and retried attempt, the immutable source commit and input digests,
+# separately record execution and verification, and preserve failed attempt manifests.
+# Bind figure manifests to the exact attempt, plotted input digest and output inventory.
+
+# Optional extension, used only when a linked record carries these fields.
+# extension_schema: lab.run-extension/1
+# source_commit: <exact Git commit>
+# attempt_id: <immutable run attempt>
+# verification_ref: <exact reviewed method, scope and result reference>
+# original_asset_ref: <logical raw result reference>
+# figure_manifest_ref: <logical source-bound figure manifest>
