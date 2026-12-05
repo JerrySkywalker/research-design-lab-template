@@ -2,6 +2,11 @@
 
 This file records public template changes. An instance has its own history and does not inherit a later template release automatically.
 
+## v1.2.0
+
+- Described optional candidate and human-reviewed Lab memory, problem and evidence binding, and five derived figures.
+- Preserved Git, Markdown and native tool workflows, existing scientific authority and project upgrade rules.
+
 ## v1.1.0
 
 - Added an optional Lean/Mathlib Formal Mathematics profile with a synthetic Blueprint, statement and definition lock, axiom audit, and evidence guidance. The normal Lab workflow and source validators retain their existing dependencies.

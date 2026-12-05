@@ -11,3 +11,6 @@ Use this procedure when a long Owner/assistant research discussion contains mate
 7. Review for accidental private material, credentials, raw transcript text, unsupported claims, and implied promotion. Keep access or provenance limits explicit.
 
 If a statement cannot be distinguished as Owner-provided, assistant-proposed, or unresolved, retain it as unresolved rather than assigning decision status.
+
+When project memory intake is authorized, propose a short candidate with fixed source references and explicit uncertainty. Keep raw conversation text and restricted sources in their authorized location. The [optional research memory guidance](../docs/RESEARCH_MEMORY.md)
+defines how to retain the candidate and record independent human review.

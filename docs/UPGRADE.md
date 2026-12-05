@@ -73,6 +73,10 @@ Keep the baseline small. Store cumulative detail in `TEMPLATE_UPGRADES.md`:
 - `.gitignore` and `.gitattributes` are specialized safety/portability rules. Merge generic intent semantically while preserving local rules. `generated/` and `scratch/` remain ignored/local and are never synchronized.
 - Consumed `.gitkeep`, quick-start prose, blank placeholders, and template identity are bootstrap-only. Do not restore them to a specialized project.
 
+## Optional research continuity
+
+Generic memory and scientific workflow guidance can be ported for future use. An existing memory history, summary, project configuration, obligations and evidence are instance-owned. An absent or locally declined optional capability is eligible for an explicit SKIP. Never initialize, activate or adopt project records as a side effect of a template review.
+
 ## Review sequence and stop conditions
 
 1. Verify admitted instance scope, known-clean state, baseline/history metadata, local governance, and exact old/new template commits.
