@@ -2,6 +2,13 @@
 
 This file records public template changes. An instance has its own history and does not inherit a later template release automatically.
 
+## v1.3.0
+
+- Added optional Hierarchical Research Knowledge (HRK) scopes, knowledge loading, baseline and lineage views, and branch-independent research recovery.
+- Added blank BASELINES and LINEAGE templates, a synthetic instrument-log example, and the read-only Python validator at scripts/validate_hrk.py.
+- Preserved the single-layer rf.memory/1 format and default inactive memory. The validator reports LEGACY for projects without a hierarchy. Existing Labs can adopt scopes and companion views through their own review process.
+- Released the Design Lab Template independently. Research Vault Template v1.2.0 remains the compatible companion release.
+
 ## v1.2.0
 
 - Described optional candidate and human-reviewed Lab memory, problem and evidence binding, and five derived figures.
