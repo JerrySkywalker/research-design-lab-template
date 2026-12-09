@@ -2,7 +2,7 @@
 
 An intentionally small, agent-native starting point for executable research. It separates candidate research, evidence, and explicit Owner-adopted project state so a new project can begin work without inheriting a domain or an architecture.
 
-The [stable v1.2.0 release](https://github.com/JerrySkywalker/research-design-lab-template/releases/tag/v1.2.0) includes optional Lean/Mathlib support. The [Research Vault Template](https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.2.0) holds reviewed knowledge shared across projects. A separate [Research Publication Template](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) collection can use reviewed evidence references when a manuscript is in scope. The link identifies a compatible RPT baseline. Later RPT releases follow an independent version cycle.
+The [stable v1.3.0 release](https://github.com/JerrySkywalker/research-design-lab-template/releases/tag/v1.3.0) adds optional HRK and retains optional Lean/Mathlib support. The [Research Vault Template](https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.2.0) holds reviewed knowledge shared across projects. A separate [Research Publication Template](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) collection can use reviewed evidence references when a manuscript is in scope. The link identifies a compatible RPT baseline. Later RPT releases follow an independent version cycle.
 
 ## Start a new project
 
