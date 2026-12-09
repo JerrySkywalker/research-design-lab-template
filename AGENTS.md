@@ -45,3 +45,9 @@ Before creating or changing a specialized instance, read [specialization](docs/S
 Optional project memory follows the [research memory guide](docs/RESEARCH_MEMORY.md).
 Keep candidates and exact human approvals separate. Treat generated summaries and
 figures as derived project records with the scope and source boundaries they carry.
+
+If the instance adopts [HRK](docs/RESEARCH_MEMORY.md#optional-hierarchical-research-knowledge),
+follow its declared MEMORY, BASELINES and LINEAGE paths in cold_start, routine
+or topic_review mode. Stop the affected research handoff if a required view,
+approval, source, route or permission fails. An explicitly authorized maintenance
+task may inspect and repair that boundary within its own access and mutation scope.

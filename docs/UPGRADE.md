@@ -77,6 +77,8 @@ Keep the baseline small. Store cumulative detail in `TEMPLATE_UPGRADES.md`:
 
 Generic memory and scientific workflow guidance can be ported for future use. An existing memory history, summary, project configuration, obligations and evidence are instance-owned. An absent or locally declined optional capability is eligible for an explicit SKIP. Never initialize, activate or adopt project records as a side effect of a template review.
 
+Instances with one memory layer or no memory can continue using their existing paths, index and review process. Adding a hierarchy, research scope or companion view requires explicit instance admission. Preserve existing approved bytes, source identities, obligations and approval history. Follow the [optional HRK contract](RESEARCH_MEMORY.md#optional-hierarchical-research-knowledge) only within the scope the instance chooses to adopt.
+
 ## Review sequence and stop conditions
 
 1. Verify admitted instance scope, known-clean state, baseline/history metadata, local governance, and exact old/new template commits.

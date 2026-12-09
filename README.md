@@ -65,6 +65,8 @@ Claims use explicit labels: **SOURCE FACT**, **OWNER-PROVIDED**, **INFERENCE**, 
 
 [Research memory](docs/RESEARCH_MEMORY.md) and [scientific problem records](docs/SCIENTIFIC_PROBLEM.md) provide optional conventions for resumption, run provenance and research figures.
 
+A Lab can opt into [Hierarchical Research Knowledge](docs/RESEARCH_MEMORY.md#optional-hierarchical-research-knowledge) when it needs separately scoped memory, baseline and lineage views. The default is the blank single-layer workspace. The [synthetic example](examples/hierarchical-research-knowledge/README.md) shows a required focus and a topic loaded on demand.
+
 ## Optional Formal Mathematics
 
 Use the [Formal Mathematics profile](docs/FORMAL_MATHEMATICS.md) when a claim needs a Lean/Mathlib proof. The synthetic example covers a Blueprint, a locked statement and definition, a checked proof and a failed conjecture. Ordinary Lab work and template validation continue to use Git and Python. If you already have a project, follow [safe instance upgrades](docs/UPGRADE.md) before porting any part of the example.
