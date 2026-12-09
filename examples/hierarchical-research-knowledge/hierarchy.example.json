@@ -1,0 +1,119 @@
+{
+  "schema": "rf.memory.hierarchy/1",
+  "version": 1,
+  "root_id": "LAB",
+  "active_focus": "BENCH-01",
+  "load_modes": {
+    "cold_start": {
+      "full": [
+        "MEMORY",
+        "BASELINES",
+        "LINEAGE"
+      ],
+      "related": []
+    },
+    "routine": {
+      "full": [
+        "MEMORY"
+      ],
+      "related": [
+        "BASELINES",
+        "LINEAGE"
+      ]
+    },
+    "topic_review": {
+      "full": [
+        "MEMORY"
+      ],
+      "related": [
+        "BASELINES",
+        "LINEAGE",
+        "SOURCES"
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "id": "LAB",
+      "parent_id": null,
+      "level": "L1",
+      "scope": "Synthetic instrument-log lab",
+      "memory_path": "memory/MEMORY.md",
+      "manifest_path": "memory/manifest.json",
+      "read_policy": "ROOT",
+      "required_children": [
+        "BENCH-01"
+      ],
+      "visibility": "PUBLIC",
+      "approval_status": "APPROVED",
+      "active": true,
+      "knowledge_files": {
+        "MEMORY": {
+          "path": "memory/MEMORY.md",
+          "candidate_path": "candidates/lab/MEMORY.md",
+          "sha256": "d7a4835aefbd2609958bf6f937d0f5d4621cd5be84f848d441d09632d2b9f59c"
+        },
+        "BASELINES": {
+          "path": "memory/BASELINES.md",
+          "candidate_path": "candidates/lab/BASELINES.md",
+          "sha256": "f79ed57a5754013198f46081ed62fd853317561f648dcea44b9be13aca4c2e31"
+        },
+        "LINEAGE": {
+          "path": "memory/LINEAGE.md",
+          "candidate_path": "candidates/lab/LINEAGE.md",
+          "sha256": "5fb1e8e577f59bb3f0d72ddfd8317d5855d96122e5359490c8811041b87e60db"
+        }
+      }
+    },
+    {
+      "id": "BENCH-01",
+      "parent_id": "LAB",
+      "level": "L2",
+      "scope": "Signal Bench",
+      "memory_path": "memory/systems/signal-bench/MEMORY.md",
+      "manifest_path": "memory/systems/signal-bench/manifest.json",
+      "read_policy": "REQUIRED",
+      "required_children": [],
+      "visibility": "PUBLIC",
+      "approval_status": "APPROVED",
+      "active": true,
+      "knowledge_files": {
+        "MEMORY": {
+          "path": "memory/systems/signal-bench/MEMORY.md",
+          "candidate_path": "candidates/focus/MEMORY.md",
+          "sha256": "4054b081fd93783f6a0dc62dab25bdbb4ea1bfe2947f4703a99cbe01118991d3"
+        },
+        "BASELINES": {
+          "path": "memory/systems/signal-bench/BASELINES.md",
+          "candidate_path": "candidates/focus/BASELINES.md",
+          "sha256": "16931c0ef0399f70407eb2df1d3d5f6b510cd86b0bfdbddd9ce943e23c60190b"
+        },
+        "LINEAGE": {
+          "path": "memory/systems/signal-bench/LINEAGE.md",
+          "candidate_path": "candidates/focus/LINEAGE.md",
+          "sha256": "9463bf132add01cfb90b311a348cfb2f42fe713f7ad45c3828ee6e50a5ab495e"
+        }
+      }
+    },
+    {
+      "id": "BENCH-02",
+      "parent_id": "LAB",
+      "level": "L2",
+      "scope": "Comparison bench",
+      "memory_path": "memory/systems/comparison-bench/MEMORY.md",
+      "manifest_path": "memory/systems/comparison-bench/manifest.json",
+      "read_policy": "ON_DEMAND",
+      "required_children": [],
+      "visibility": "PUBLIC",
+      "approval_status": "APPROVED",
+      "active": true,
+      "knowledge_files": {
+        "MEMORY": {
+          "path": "memory/systems/comparison-bench/MEMORY.md",
+          "candidate_path": "candidates/comparison/MEMORY.md",
+          "sha256": "14a87b534805d5b9268feaff45f752180570cfc3aa997832702e206468cab2ea"
+        }
+      }
+    }
+  ]
+}
